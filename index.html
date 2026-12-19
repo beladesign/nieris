@@ -10,6 +10,17 @@
 @keyframes heroLogoGlitchA{0%,86%,100%{opacity:0;transform:translate(0,0)}87%{opacity:.38;transform:translate(-5px,1px)}88%{opacity:0}89%{opacity:.46;transform:translate(3px,-1px)}90%{opacity:0}91%{opacity:.24;transform:translate(-2px,0)}92%{opacity:0}}
 @keyframes heroLogoGlitchB{0%,76%,100%{opacity:0;transform:translate(0,0)}77%{opacity:.34;transform:translate(5px,-1px)}78%{opacity:0}79%{opacity:.42;transform:translate(-3px,1px)}80%{opacity:0}81%{opacity:.2;transform:translate(2px,0)}82%{opacity:0}}
 @media (max-width:720px){.hero-logo-glitch{width:min(94vw,680px)}}
+
+.hero-actions .action-link-upcoming{cursor:default;opacity:.76;transition:none}
+.hero-actions .action-link-upcoming:hover{background:transparent;color:#f0e5f2}
+.hero-actions .action-link-upcoming .action-soon{
+  justify-self:end;color:var(--c-pink1);border:1px solid rgba(215,169,189,.3);
+  border-radius:999px;padding:5px 8px;white-space:nowrap;
+  font:600 8px/1 var(--mono);letter-spacing:.08em
+}
+@media (max-width:950px) {
+  .hero-actions .action-link-upcoming .action-soon{font-size:7px;padding:5px 6px}
+}
 </style></head><body class="page-home"><div aria-hidden="true" class="neo-field">
 <span class="neo-grid"></span>
 <span class="neo-ring neo-ring-a"></span>
@@ -46,6 +57,7 @@
 <div class="hero-actions"><span class="actions-system-label">ACCESS POINTS</span>
 <a class="action-link" href="/credits"><span class="action-index">01</span><span data-i18n="home.cta_artists">Conheça os artistas</span><svg viewbox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"></path></svg></a>
 <a class="action-link" href="/lore"><span class="action-index">02</span><span data-i18n="home.cta_lore">Leia a lore</span><svg viewbox="0 0 24 24"><path d="M5 12h13M13 7l5 5-5 5"></path></svg></a>
+<div class="action-link action-link-upcoming" aria-label="AMV em breve"><span class="action-index">03</span><span data-i18n="home.cta_amv">Lançamento do AMV</span><span class="action-soon" data-i18n="home.cta_soon">EM BREVE</span></div>
 </div>
 </div>
 <div aria-hidden="true" class="hero-caption"><span>DREAM</span><span>NIGHTMARE</span><span>ECHO</span></div>
