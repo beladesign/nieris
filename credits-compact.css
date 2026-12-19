@@ -70,3 +70,21 @@
  .page-credits .credit-gallery-count{font-size:8px}
 }
 @media(prefers-reduced-motion:reduce){.page-credits .credit-card-compact:before{animation:none!important}}
+
+/* Featured channel editor */
+.page-credits .credit-card-compact.credit-featured{grid-column:1/-1;min-height:112px;background:linear-gradient(110deg,rgba(255,181,224,.095),rgba(255,181,224,.035) 70%);border-color:rgba(255,181,224,.25);isolation:isolate}
+.page-credits .credit-featured .credit-head{position:relative;z-index:1}
+.page-credits .credit-featured .artist-copy h2{color:#f9d7ec}
+.page-credits .credit-featured .artist-copy p{color:#c6a7bf}
+.page-credits .credit-featured .artist-avatar{width:56px;height:56px;min-width:56px;border-color:rgba(255,181,224,.45)}
+.page-credits .credit-featured:before{inset:0;z-index:2;background:linear-gradient(110deg,transparent 10%,#f6a9d5 40%,#fff0fa 50%,#e5a5d7 60%,transparent 85%);background-size:280% 100%}
+.editor-sparkles{position:absolute;inset:0;pointer-events:none;overflow:hidden;color:#ffd5ee;z-index:0}
+.editor-sparkles i{position:absolute;font-style:normal;opacity:.55;text-shadow:0 0 9px #ffb5e0;animation:editorTwinkle 3.2s ease-in-out infinite}
+.editor-sparkles i:nth-child(1){left:43%;top:20%;font-size:15px}
+.editor-sparkles i:nth-child(2){left:54%;top:65%;font-size:10px;animation-delay:-1.1s}
+.editor-sparkles i:nth-child(3){left:66%;top:30%;font-size:20px;animation-delay:-2s}
+.editor-sparkles i:nth-child(4){left:76%;top:68%;font-size:13px;animation-delay:-.6s}
+.editor-sparkles i:nth-child(5){left:84%;top:16%;font-size:9px;animation-delay:-1.6s}
+@keyframes editorTwinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:.9;transform:scale(1.12)}}
+@media(max-width:480px){.page-credits .credit-featured .artist-avatar{width:46px;height:46px;min-width:46px}.editor-sparkles{opacity:.45}}
+@media(prefers-reduced-motion:reduce){.editor-sparkles i{animation:none}}
